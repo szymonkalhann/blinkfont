@@ -1,4 +1,4 @@
-# rpgmakermv_typescript_dts
+# XamDockManager
 ソースコードの2次配布、販売はお控えください
 
 ## Botについて
