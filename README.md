@@ -1,4 +1,4 @@
-# XamDockManager
+# SweetMagic
 ソースコードの2次配布、販売はお控えください
 
 ## Botについて
