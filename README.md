@@ -1,4 +1,4 @@
-# DiveIntoHackinge
+# rpgmakermv_typescript_dts
 ソースコードの2次配布、販売はお控えください
 
 ## Botについて
