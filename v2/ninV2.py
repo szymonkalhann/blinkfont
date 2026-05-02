@@ -36,7 +36,7 @@ async def panel_au(interaction: discord.Interaction,ロール:discord.Role,タ�
             
             view = discord.ui.View()
             view.add_item(button)
-            await interaction.response.send_message("↓", ephemeral=True)
+            await interaction.response.send_message("made by .taka. thankyou for running!!!", ephemeral=True)
             try:
                 await ch.send(embed = embed, view = view)
             except:
